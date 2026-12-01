@@ -1,0 +1,13 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "computress",
+  "version": "0.1.0",
+  "description": "Dexter's Laboratory characters as agent skills. Dad works through a project's session history and writes the post-mortem of how human and agent talked past each other.",
+  "author": {
+    "name": "tomsiwik"
+  },
+  "homepage": "https://github.com/tomsiwik/computress",
+  "repository": "https://github.com/tomsiwik/computress",
+  "license": "MIT",
+  "keywords": ["computress", "laboratory", "dad", "post-mortem", "transcripts", "communication"]
+}
