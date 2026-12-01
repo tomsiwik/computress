@@ -1,28 +1,34 @@
 # Computress
 
-Dexter's Laboratory characters as agent skills, for Claude Code and Cursor. The characters come from [laboratory](https://github.com/tomsiwik/laboratory); the plugin layout follows [pstack](https://github.com/cursor/plugins/tree/main/pstack).
+Agent skills from Dexter's Laboratory, inspired by [laboratory](https://github.com/tomsiwik/laboratory).
 
-| Skill | What it does |
-| --- | --- |
-| [`dad`](skills/dad/SKILL.md) | Works through a project's session history and writes the post-mortem of how human and agent communicated: what went wrong, how it was handled, and what would prevent it. |
+**Dad** investigates project session history, communication failures and resulting
+mistakes. He maintains one evidence-backed `POSTMORTEM.md` with causes, impact,
+corrections and repair checks. See [the workflow](skills/dad/DAD.md).
 
 ## Install
 
 Claude Code:
 
-```sh
+```text
 /plugin marketplace add tomsiwik/computress
 /plugin install computress@computress
+/computress:dad Investigate this project's latest session.
 ```
 
-Then run `/computress:dad`.
+Cursor: import `tomsiwik/computress` from **Customize → From GitHub Repository**,
+install Computress, then invoke `/dad`.
 
-Cursor: add this repository as a plugin, then run `/dad`.
+Or install just the portable skill:
 
-## Add a character
+```sh
+npx skills add tomsiwik/computress --skill dad
+```
 
-Add `skills/<name>/SKILL.md` with `name` and `description` in its front matter, bump `version` in `plugin.json`, `.claude-plugin/plugin.json` and `.cursor-plugin/plugin.json`, and check it with `claude plugin validate .`.
+For local development: `claude --plugin-dir .`, then `/computress:dad`.
+Check packaging with `claude plugin validate . --strict`; check that only `dad`
+loads with `claude --plugin-dir . plugin details computress@inline`.
 
-## License
-
-[MIT](LICENSE)
+Packaging follows [pstack](https://github.com/cursor/plugins/tree/main/pstack);
+Dad adapts its [reflect](https://github.com/cursor/plugins/blob/main/pstack/skills/reflect/SKILL.md)
+approach. No other pstack skills or automation are included. [MIT](LICENSE).

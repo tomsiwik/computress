@@ -1,0 +1,16 @@
+{
+  "name": "computress",
+  "owner": {
+    "name": "tomsiwik"
+  },
+  "metadata": {
+    "description": "Computress: Dexter\u2019s Laboratory agent skills."
+  },
+  "plugins": [
+    {
+      "name": "computress",
+      "source": "./",
+      "description": "Dad investigates agent session history and communication failures, maintaining an evidence-backed post-mortem and repair handoff."
+    }
+  ]
+}

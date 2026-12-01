@@ -4,13 +4,13 @@
     "name": "tomsiwik"
   },
   "metadata": {
-    "description": "Dexter's Laboratory characters as agent skills."
+    "description": "Computress: Dexter\u2019s Laboratory agent skills."
   },
   "plugins": [
     {
       "name": "computress",
       "source": "./",
-      "description": "Dexter's Laboratory characters as agent skills. Dad works through a project's session history and writes the post-mortem of how human and agent talked past each other."
+      "description": "Dad investigates agent session history and communication failures, maintaining an evidence-backed post-mortem and repair handoff."
     }
   ]
 }
